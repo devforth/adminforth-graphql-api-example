@@ -110,4 +110,4 @@ app.post('/graphql', async (req, res) => {
   });
 });
 
-app.listen(3001, () => console.log('API running on http://localhost:3001'));
+app.listen(3001, '127.0.0.1', () => console.log('API running on http://localhost:3001'));

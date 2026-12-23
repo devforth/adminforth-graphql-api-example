@@ -4,6 +4,8 @@ A minimal GraphQL API that serves as the backend for the [Working without direct
 
 Exposes two entities — `Apartment` and `AdminUser` — via GraphQL queries and mutations backed by PostgreSQL through Prisma.
 
+Demo only: the API has no authentication and returns password hashes, so do not make it reachable from a network.
+
 ## Prerequisites
 
 A running PostgreSQL instance. Quickest way with Docker:
